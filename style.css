@@ -1,0 +1,384 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body.login-body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("Resource/bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.login{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 36px;
+    flex-direction: column;
+    background: #ffffff;
+    padding: 32px 28px;
+    width: 360px;
+    border: 1px solid #ff0000;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+.title-login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 18px;
+}
+.pfp-none{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 18px;
+    box-shadow: #FF0000 0px 0px 0px 2px;
+}
+.login-text{
+    font-size: 24px;
+    font-weight: 600;
+}
+form{
+    width: 100%;
+}
+.form-email{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+.form-password{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+label{
+    font-size: 14px;
+    margin-bottom: 6px;
+    margin-left: 6px;
+    color: #333;
+}
+input{
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+input:focus{
+    border-color: #FF0000;
+}
+.forgot-password{
+    font-size: 13px;
+    text-align: right;
+    margin-bottom: 12px;
+    margin-top: 8px;
+    margin-right: 6px;
+    color: #FF0000;
+    cursor: pointer;
+}
+.button-login{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #FF0000;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.button-login:hover{
+    background: #950101;
+}
+.continue-with{
+    text-align: center;
+    margin: 18px 0 10px;
+    font-size: 13px;
+    color: #777;
+}
+.google-login{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+.google-logo{
+    width: 36px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.footer-login{
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #777;
+}
+
+body.dashboard-body{
+    min-height: 100vh;
+    background-image: url("Resource/bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.header-dashboard{
+    text-align: center;
+    padding: 24px;
+}
+.dashboard-title{
+    font-size: 40px;
+    font-weight: 700;
+    color: #ff0000;
+}
+.dashboard-subtitle{
+    font-size: 16px;
+    margin-top: -6px;
+    color: #ffffff;
+}
+.poster-img{
+    width: 100%;
+    height: 240px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.movie-list{
+    display: flex;
+    padding: 20px 20px;
+    gap: 20px;
+    overflow-x: auto;
+}
+.poster{
+    min-width: 180px;
+    max-width: 180px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+}
+.poster h3{
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+.poster p{
+    font-size: 12px;
+    color: grey;
+}
+.pesanD-button{
+    margin-top: 14px;
+    text-align: center;
+}
+.pesanD-button button{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #ff0000;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.pesanD-button button:hover{
+    background: #950101;
+}
+
+body.order-body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("Resource/bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.pemesanan{
+    background: #ffffff;
+    width: 480px;
+    padding: 32px 28px;
+    border-radius: 12px;
+    border: 1px solid #ff0000;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.title-order{
+    text-align: center;
+    margin-bottom: 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ff0000;
+}
+.input-order{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.text-order{
+    font-size: 14px;
+    margin-top: 12px;
+    margin-left: 6px;
+}
+.input-order input{
+    padding: 10px 12px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid #ccc;
+}
+.input-order input:focus{
+    border-color: #ff0000;
+}
+.film-table{
+    width: 100%;
+}
+.film-table input{
+    cursor: pointer;
+}
+.film-table label{
+    font-size: 14px;
+    cursor: pointer;
+}
+.input-order button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.pesan-button{
+    background: #ff0000;
+    color: #ffffff;
+}
+.pesan-button:hover{
+    background: #950101;
+}
+.reset-button{
+    background: greywhite;
+    color: grey;
+}
+.reset-button:hover{
+    background: darkgrey;
+}
+
+body.success-body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("Resource/bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.berhasil{
+    background: #ffffff;
+    width: 340px;
+    padding: 28px 26px;
+    border-radius: 12px;
+    border: 1px solid #ff0000;
+    text-align: center;
+}
+.berhasil h2{
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ff0000;
+}
+.berhasil p{
+    font-size: 14px;
+    color: grey;
+}
+.detail-button{
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #ff0000;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.detail-button:hover{
+    background: #950101;
+}
+
+body.invoice-body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("Resource/bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.invoice{
+    background: #ffffff;
+    width: 380px;
+    padding: 28px 26px;
+    border-radius: 12px;
+    border: 1px solid #ff0000;
+    text-align: left;
+}
+.invoice h2{
+    text-align: center;
+    margin-bottom: 16px;
+    color: #ff0000;
+}
+.invoice p{
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+}
+.invoice form{
+    margin-top: 16px;
+}
+.pesanLagi-button{
+    width: 100%;
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #ff0000;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.pesanLagi-button:hover{
+    background: #950101;
+}
+
+.header{
+    width: 100%;
+    padding: 14px 24px;
+    background: #000000a0;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(6px);
+}
+.logo{
+    font-size: 20px;
+    font-weight: 700;
+    color: #ff0000;
+}
+.user-email{
+    font-size: 14px;
+    background: #950101;
+    color: #777;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
